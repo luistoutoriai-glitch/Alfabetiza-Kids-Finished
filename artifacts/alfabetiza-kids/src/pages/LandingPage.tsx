@@ -15,6 +15,7 @@ import fichasSilabicas from '@assets/image_1783361140901.png';
 import kitReforco from '@assets/image_1783361336205.png';
 import atividadesLudicas from '@assets/image_1783361509682.png';
 import certificadoPequenoLeitor from '@assets/image_1783362425575.png';
+import guiaRotina from '@assets/image_1783362878780.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -111,6 +112,12 @@ const bonuses = [
     title: "Certificado Pequeno Leitor",
     desc: "Um certificado pronto para imprimir e entregar quando a criança finalizar as atividades, criando uma sensação de conquista, orgulho e motivação pelo aprendizado.",
     image: certificadoPequenoLeitor
+  },
+  {
+    num: "BÔNUS 5",
+    title: "Guia de Rotina Alfabetiza Kids",
+    desc: "Um passo a passo simples para aplicar o material em poucos minutos por dia, ajudando a organizar as atividades e tornar o aprendizado mais constante, leve e produtivo.",
+    image: guiaRotina
   }
 ];
 
@@ -517,7 +524,8 @@ export default function LandingPage() {
                       "Bônus 1: Fichas Silábicas Extras",
                       "Bônus 2: Kit de Reforço da Alfabetização",
                       "Bônus 3: Atividades Lúdicas de Fixação",
-                      "Bônus 4: Certificado Pequeno Leitor"
+                      "Bônus 4: Certificado Pequeno Leitor",
+                      "Bônus 5: Guia de Rotina Alfabetiza Kids"
                     ].map((item, i) => (
                       <li key={i} className="flex items-start gap-3">
                         <CheckCircle2 className="w-5 h-5 text-[#FF7A00] shrink-0 mt-0.5" />
@@ -696,7 +704,7 @@ export default function LandingPage() {
                 { q: "Como vou receber o produto?", a: "Logo após a confirmação do pagamento, você receberá um e-mail com o link para acessar e baixar o material." },
                 { q: "Preciso pagar frete?", a: "Não! Por ser um material digital, não há cobrança de frete. Você recebe tudo online, de forma imediata." },
                 { q: "Posso imprimir mais de uma vez?", a: "Sim! O arquivo PDF pode ser impresso quantas vezes você precisar, sem nenhuma limitação." },
-                { q: "Qual a diferença entre o Kit Essencial e o Kit Completo?", a: "O Kit Essencial inclui o Caderno de Grafismo em PDF com atividades de traçado e coordenação motora. O Kit Completo inclui todo o conteúdo do Essencial mais as Atividades Fonéticas, Fichas Interativas, Montagem de Palavras e os 4 Bônus exclusivos." }
+                { q: "Qual a diferença entre o Kit Essencial e o Kit Completo?", a: "O Kit Essencial inclui o Caderno de Grafismo em PDF com atividades de traçado e coordenação motora. O Kit Completo inclui todo o conteúdo do Essencial mais as Atividades Fonéticas, Fichas Interativas, Montagem de Palavras e os 5 Bônus exclusivos." }
               ].map((faq, i) => (
                 <AccordionItem key={i} value={`item-${i}`} className="bg-white border border-gray-100 rounded-2xl px-6 py-2 shadow-sm">
                   <AccordionTrigger className="text-left font-display font-bold text-lg text-[#002B7F] hover:no-underline hover:text-[#0077E6]">
