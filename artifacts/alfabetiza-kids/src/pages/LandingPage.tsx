@@ -651,14 +651,6 @@ export default function LandingPage() {
             Alfabetiza Kids
           </div>
           
-          <div className="flex flex-wrap justify-center gap-6 text-sm font-medium text-white/70 mb-8">
-            <a href="#" className="hover:text-white transition-colors">Política de Privacidade</a>
-            <span className="text-white/30">•</span>
-            <a href="#" className="hover:text-white transition-colors">Termos de Uso</a>
-            <span className="text-white/30">•</span>
-            <a href="#" className="hover:text-white transition-colors">Suporte</a>
-          </div>
-          
           <p className="text-white/50 text-sm">
             © 2026 Alfabetiza Kids. Todos os direitos reservados.
           </p>
