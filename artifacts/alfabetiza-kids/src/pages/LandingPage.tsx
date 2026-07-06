@@ -13,6 +13,7 @@ import fotoProfessoraHero from '@assets/image_1783326285174.png';
 import fotoMaeCrianca from '@assets/image_1783360676245.png';
 import fichasSilabicas from '@assets/image_1783361140901.png';
 import kitReforco from '@assets/image_1783361336205.png';
+import atividadesLudicas from '@assets/image_1783361509682.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -329,7 +330,7 @@ export default function LandingPage() {
                 num: "BÔNUS 3",
                 title: "Atividades Lúdicas de Fixação",
                 desc: "Exercícios divertidos para manter a criança interessada e reforçar o aprendizado de forma leve e prática.",
-                image: null
+                image: atividadesLudicas
               }
             ].map((bonus, i) => (
               <FadeIn key={i} delay={i * 0.1}>
