@@ -7,6 +7,7 @@ import montagemPalavras from '@assets/image_1783324566568.png';
 import atividadesFoneticas from '@assets/image_1783324764973.png';
 import seloGarantia from '@assets/garantia-removebg-preview_1783325555598.png';
 import fotoMae from '@assets/image_1783325438688.png';
+import fotoProfessora from '@assets/image_1783325582842.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -529,7 +530,8 @@ export default function LandingPage() {
                 text: "Uso o material com meus alunos na sala de reforço e a diferença é enorme. As fichas são bem elaboradas e as crianças adoram as atividades de montagem de palavras. Super recomendo para outras professoras!",
                 name: "Professora Camila R.",
                 role: "Professora do 1º ano",
-                color: "bg-[#0077E6]"
+                color: "bg-[#0077E6]",
+                photo: fotoProfessora
               },
               {
                 text: "Trabalho como psicopedagoga e indico esse kit para as famílias dos meus pacientes. O material é lúdico, progressivo e ajuda muito no processo de alfabetização. Excelente custo-benefício.",
