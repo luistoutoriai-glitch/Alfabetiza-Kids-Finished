@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import PurchaseNotification from '../components/PurchaseNotification';
 import productMockup from '@assets/image_1783323107462.png';
+import fichasInterativas from '@assets/fichas_interativas_1783324224158.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -462,14 +463,20 @@ export default function LandingPage() {
                   { title: "Mockup da capa do Kit Grafismo Fonético", color: "bg-[#002B7F]", icon: BookOpen },
                   { title: "Página de atividade de grafismo", color: "bg-[#FF7A00]", icon: Pencil },
                   { title: "Atividade fonética com sons e sílabas", color: "bg-[#0077E6]", icon: Type },
-                  { title: "Fichas interativas para alfabetização", color: "bg-[#FFC400]", icon: Star },
+                  { title: "Fichas interativas para alfabetização", color: "bg-[#FFC400]", icon: Star, image: fichasInterativas },
                   { title: "Exercício de montagem de palavras", color: "bg-[#00B8B0]", icon: Puzzle }
                 ].map((slide, i) => (
                   <div key={i} className="flex-[0_0_80%] md:flex-[0_0_50%] lg:flex-[0_0_40%] min-w-0 px-3">
                     <div className="bg-[#FFF9EF] rounded-3xl p-6 border-2 border-[#00B8B0]/20 shadow-lg h-[400px] flex flex-col">
-                      <div className={`w-full flex-grow rounded-2xl ${slide.color} flex items-center justify-center relative overflow-hidden mb-6`}>
-                         <div className="absolute inset-0 bg-white/10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(255,255,255,0.2) 1px, transparent 0)', backgroundSize: '20px 20px' }}></div>
-                         <slide.icon className="w-24 h-24 text-white opacity-80" />
+                      <div className={`w-full flex-grow rounded-2xl ${slide.image ? 'bg-gray-50' : slide.color} flex items-center justify-center relative overflow-hidden mb-6`}>
+                        {slide.image ? (
+                          <img src={slide.image} alt={slide.title} className="w-full h-full object-cover rounded-2xl" />
+                        ) : (
+                          <>
+                            <div className="absolute inset-0 bg-white/10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(255,255,255,0.2) 1px, transparent 0)', backgroundSize: '20px 20px' }}></div>
+                            <slide.icon className="w-24 h-24 text-white opacity-80" />
+                          </>
+                        )}
                       </div>
                       <h3 className="text-xl font-display font-bold text-center text-[#002B7F]">
                         {slide.title}
