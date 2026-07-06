@@ -9,6 +9,7 @@ import seloGarantia from '@assets/garantia-removebg-preview_1783325555598.png';
 import fotoMae from '@assets/image_1783325438688.png';
 import fotoProfessora from '@assets/image_1783325582842.png';
 import fotoPsicopedagoga from '@assets/image_1783325684622.png';
+import fotoProfessoraHero from '@assets/image_1783326285174.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -105,62 +106,70 @@ export default function LandingPage() {
           <div className="absolute -bottom-40 left-1/2 w-[40rem] h-[40rem] bg-[#FF6B8A] rounded-full blur-3xl -translate-x-1/2"></div>
         </div>
 
-        <div className="max-w-5xl mx-auto text-center">
-          <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-display font-extrabold text-[#002B7F] leading-[1.1] mb-6"
-          >
-            Ajude seu filho a praticar letras, traçados e coordenação motora com{' '}
-            <span className="text-[#0077E6] inline-block -rotate-1 bg-[#FFC400]/20 px-2 rounded-lg">atividades prontas para imprimir</span>
-          </motion.h1>
+        <div className="max-w-6xl mx-auto">
+          <div className="flex flex-col-reverse md:flex-row items-center gap-10 md:gap-16">
 
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-lg md:text-xl text-[#002B7F]/80 max-w-3xl mx-auto mb-8 leading-relaxed font-medium"
-          >
-            Com o Alfabetiza Kids, a criança desenvolve grafismo, escrita, coordenação motora, sons e primeiras palavrinhas com um material educativo, visual e divertido para usar em casa ou na escola.
-          </motion.p>
+            {/* Text side */}
+            <div className="flex-1 text-center md:text-left">
+              <motion.h1
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="text-4xl md:text-5xl lg:text-6xl font-display font-extrabold text-[#002B7F] leading-[1.1] mb-6"
+              >
+                Ajude seu filho a praticar letras, traçados e coordenação motora com{' '}
+                <span className="text-[#0077E6] inline-block -rotate-1 bg-[#FFC400]/20 px-2 rounded-lg">atividades prontas para imprimir</span>
+              </motion.h1>
 
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-            className="flex flex-wrap justify-center gap-3 mb-10"
-          >
-            {['📄 PDF pronto para imprimir', '⚡ Receba na hora', '🏫 Use em casa ou na escola'].map((badge) => (
-              <span key={badge} className="bg-white border border-[#00B8B0]/30 text-[#002B7F] font-semibold text-sm px-4 py-2 rounded-full shadow-sm">
-                {badge}
-              </span>
-            ))}
-          </motion.div>
+              <motion.p
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.1 }}
+                className="text-lg md:text-xl text-[#002B7F]/80 mb-8 leading-relaxed font-medium"
+              >
+                Com o Alfabetiza Kids, a criança desenvolve grafismo, escrita, coordenação motora, sons e primeiras palavrinhas com um material educativo, visual e divertido para usar em casa ou na escola.
+              </motion.p>
 
-          <motion.div 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3 }}
-            className="relative w-full max-w-2xl mx-auto mb-10"
-          >
-            <img
-              src={productMockup}
-              alt="Kit Grafismo Fonético Alfabetiza Kids — Atividades de Grafismo"
-              className="w-full h-auto rounded-3xl shadow-2xl border border-white/60"
-            />
-          </motion.div>
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="flex flex-wrap justify-center md:justify-start gap-3 mb-8"
+              >
+                {['📄 PDF pronto para imprimir', '⚡ Receba na hora', '🏫 Use em casa ou na escola'].map((badge) => (
+                  <span key={badge} className="bg-white border border-[#00B8B0]/30 text-[#002B7F] font-semibold text-sm px-4 py-2 rounded-full shadow-sm">
+                    {badge}
+                  </span>
+                ))}
+              </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.5 }}
-          >
-            <CtaButton className="text-2xl px-12 py-6 w-full md:w-auto" />
-            <p className="mt-4 text-sm font-medium text-[#002B7F]/60 flex items-center justify-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-[#00B8B0]" />
-              Compra 100% segura e acesso imediato
-            </p>
-          </motion.div>
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 0.3 }}
+              >
+                <CtaButton className="text-xl px-10 py-5 w-full md:w-auto" />
+                <p className="mt-4 text-sm font-medium text-[#002B7F]/60 flex items-center justify-center md:justify-start gap-2">
+                  <ShieldCheck className="w-4 h-4 text-[#00B8B0]" />
+                  Compra 100% segura e acesso imediato
+                </p>
+              </motion.div>
+            </div>
+
+            {/* Image side */}
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.15 }}
+              className="flex-1 w-full"
+            >
+              <img
+                src={fotoProfessoraHero}
+                alt="Professora segurando o Kit Grafismo Fonético Alfabetiza Kids"
+                className="w-full h-auto rounded-3xl shadow-2xl border border-white/60 object-cover"
+              />
+            </motion.div>
+
+          </div>
         </div>
       </section>
 
