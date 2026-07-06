@@ -245,38 +245,43 @@ export default function LandingPage() {
       </section>
 
       {/* Section 3 — Why choose us */}
-      <section className="py-20 px-4 relative overflow-hidden">
+      <section className="py-16 px-4 relative overflow-hidden">
         <div className="max-w-5xl mx-auto">
           <FadeIn>
-            <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-5xl font-display font-bold mb-4">
                 Por que escolher nosso material?
               </h2>
-              <p className="text-xl text-[#002B7F]/80 max-w-2xl mx-auto font-medium">
+              <p className="text-lg md:text-xl text-[#002B7F]/80 max-w-2xl mx-auto font-medium">
                 Desenvolvido com carinho para tornar a alfabetização um momento de descoberta, não de frustração.
               </p>
             </div>
           </FadeIn>
 
-          <div className="grid md:grid-cols-2 gap-x-12 gap-y-8">
+          <div className="grid md:grid-cols-2 gap-5">
             {[
-              "Ajuda no processo de alfabetização infantil",
-              "Estimula a leitura e a escrita de forma divertida",
-              "Trabalha coordenação motora, sons, sílabas e palavras",
-              "Pode ser usado em casa, escolas, reforço escolar e atendimentos pedagógicos",
-              "É simples de aplicar, mesmo para quem não tem experiência",
-              "Ajuda a criança a aprender sem pressão e sem tornar o estudo cansativo",
-              "É um material visual, prático e pronto para imprimir",
-              "Ajuda pais, mães e professores a criarem uma rotina de aprendizado mais leve"
-            ].map((text, i) => (
-              <FadeIn key={i} delay={i * 0.05} className="flex items-start gap-4">
-                <div className="mt-1 flex-shrink-0 w-8 h-8 rounded-full bg-[#00B8B0]/20 flex items-center justify-center">
-                  <CheckCircle2 className="w-5 h-5 text-[#00B8B0]" />
+              { icon: '🌟', title: 'Aprendizado mais leve', desc: 'Atividades visuais para a criança aprender sem pressão.', bg: 'bg-[#FFC400]/15', border: 'border-[#FFC400]/40' },
+              { icon: '✏️', title: 'Desenvolve coordenação motora', desc: 'Ajuda no traçado, escrita e controle dos movimentos.', bg: 'bg-[#0077E6]/10', border: 'border-[#0077E6]/30' },
+              { icon: '🔤', title: 'Trabalha sons e sílabas', desc: 'Exercícios para reconhecer letras, sons e primeiras palavrinhas.', bg: 'bg-[#00B8B0]/10', border: 'border-[#00B8B0]/30' },
+              { icon: '🏫', title: 'Use em casa ou na escola', desc: 'Material pronto para imprimir e aplicar no dia a dia.', bg: 'bg-[#FF6B8A]/10', border: 'border-[#FF6B8A]/30' },
+            ].map((card, i) => (
+              <FadeIn key={i} delay={i * 0.08}>
+                <div className={`flex items-start gap-4 p-5 rounded-2xl border ${card.bg} ${card.border}`}>
+                  <span className="text-3xl flex-shrink-0 leading-none mt-0.5">{card.icon}</span>
+                  <div>
+                    <h3 className="font-display font-bold text-[#002B7F] text-lg mb-1">{card.title}</h3>
+                    <p className="text-[#002B7F]/75 text-base leading-snug">{card.desc}</p>
+                  </div>
                 </div>
-                <p className="text-lg font-medium text-[#002B7F]/90 leading-relaxed">{text}</p>
               </FadeIn>
             ))}
           </div>
+
+          <FadeIn delay={0.35}>
+            <p className="text-center text-sm md:text-base text-[#002B7F]/60 font-medium mt-8">
+              Também ajuda com coordenação, leitura inicial, escrita, rotina de estudo e reforço escolar.
+            </p>
+          </FadeIn>
         </div>
       </section>
 
