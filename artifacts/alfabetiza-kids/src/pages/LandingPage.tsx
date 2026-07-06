@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import PurchaseNotification from '../components/PurchaseNotification';
 import productMockup from '@assets/image_1783323107462.png';
 import fichasInterativas from '@assets/fichas_interativas_1783324224158.png';
+import kitGrafismo from '@assets/kit_grafismo_1783324355066.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -460,7 +461,7 @@ export default function LandingPage() {
             <div className="overflow-hidden cursor-grab active:cursor-grabbing" ref={emblaRef}>
               <div className="flex gap-6 py-8">
                 {[
-                  { title: "Mockup da capa do Kit Grafismo Fonético", color: "bg-[#002B7F]", icon: BookOpen },
+                  { title: "Mockup da capa do Kit Grafismo Fonético", color: "bg-[#002B7F]", icon: BookOpen, image: kitGrafismo },
                   { title: "Página de atividade de grafismo", color: "bg-[#FF7A00]", icon: Pencil },
                   { title: "Atividade fonética com sons e sílabas", color: "bg-[#0077E6]", icon: Type },
                   { title: "Fichas interativas para alfabetização", color: "bg-[#FFC400]", icon: Star, image: fichasInterativas },
