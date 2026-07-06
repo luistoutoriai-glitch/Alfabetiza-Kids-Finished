@@ -86,9 +86,43 @@ function useCountdown(initialMinutes: number) {
   return { minutes, seconds };
 }
 
+const bonuses = [
+  {
+    num: "BÔNUS 1",
+    title: "Fichas Silábicas Extras",
+    desc: "Fichas prontas para trabalhar sílabas simples e ajudar a criança a formar palavrinhas com mais facilidade.",
+    image: fichasSilabicas
+  },
+  {
+    num: "BÔNUS 2",
+    title: "Kit de Reforço da Alfabetização",
+    desc: "Atividades extras para reforçar leitura, escrita, sons, coordenação motora e reconhecimento de palavras.",
+    image: kitReforco
+  },
+  {
+    num: "BÔNUS 3",
+    title: "Atividades Lúdicas de Fixação",
+    desc: "Exercícios divertidos para manter a criança interessada e reforçar o aprendizado de forma leve e prática.",
+    image: atividadesLudicas
+  }
+];
+
 export default function LandingPage() {
   const { minutes, seconds } = useCountdown(15);
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
+  const [bonusEmblaRef, bonusEmblaApi] = useEmblaCarousel({ loop: true, align: 'center' });
+  const [bonusIndex, setBonusIndex] = useState(0);
+
+  // Auto-play for bonus carousel
+  useEffect(() => {
+    if (!bonusEmblaApi) return;
+    const onSelect = () => setBonusIndex(bonusEmblaApi.selectedScrollSnap());
+    bonusEmblaApi.on('select', onSelect);
+    let interval = setInterval(() => bonusEmblaApi.scrollNext(), 3000);
+    const pause = () => { clearInterval(interval); interval = setTimeout(() => { clearInterval(interval); interval = setInterval(() => bonusEmblaApi.scrollNext(), 3000); }, 4000) as unknown as ReturnType<typeof setInterval>; };
+    bonusEmblaApi.on('pointerDown', pause);
+    return () => { clearInterval(interval); bonusEmblaApi.off('select', onSelect); bonusEmblaApi.off('pointerDown', pause); };
+  }, [bonusEmblaApi]);
 
   const scrollPrev = useCallback(() => {
     if (emblaApi) emblaApi.scrollPrev();
@@ -312,50 +346,54 @@ export default function LandingPage() {
             </div>
           </FadeIn>
 
-          <div className="grid lg:grid-cols-3 gap-8">
-            {[
-              {
-                num: "BÔNUS 1",
-                title: "Fichas Silábicas Extras",
-                desc: "Fichas prontas para trabalhar sílabas simples e ajudar a criança a formar palavrinhas com mais facilidade.",
-                image: fichasSilabicas
-              },
-              {
-                num: "BÔNUS 2",
-                title: "Kit de Reforço da Alfabetização",
-                desc: "Atividades extras para reforçar leitura, escrita, sons, coordenação motora e reconhecimento de palavras.",
-                image: kitReforco
-              },
-              {
-                num: "BÔNUS 3",
-                title: "Atividades Lúdicas de Fixação",
-                desc: "Exercícios divertidos para manter a criança interessada e reforçar o aprendizado de forma leve e prática.",
-                image: atividadesLudicas
-              }
-            ].map((bonus, i) => (
+          {/* Desktop: 3 columns */}
+          <div className="hidden lg:grid lg:grid-cols-3 gap-8">
+            {bonuses.map((bonus, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <div className="bg-white rounded-3xl p-8 text-[#002B7F] h-full relative mt-6 border-b-8 border-[#FFC400]">
                   <div className="absolute -top-6 left-8 bg-[#FF7A00] text-white font-display font-bold px-4 py-2 rounded-xl shadow-lg rotate-[-3deg]">
                     {bonus.num}
                   </div>
-                  {bonus.image ? (
-                    <div className="mb-6 mt-4 flex justify-center">
-                      <img
-                        src={bonus.image}
-                        alt={bonus.title}
-                        className="w-36 h-auto rounded-2xl shadow-md object-contain"
-                      />
-                    </div>
-                  ) : (
-                    <div className="w-16 h-16 bg-[#FFF9EF] rounded-full flex items-center justify-center mb-6 mt-4">
-                      <Gift className="w-8 h-8 text-[#FF7A00]" />
-                    </div>
-                  )}
+                  <div className="mb-6 mt-4 flex justify-center">
+                    <img src={bonus.image} alt={bonus.title} className="w-36 h-auto rounded-2xl shadow-md object-contain" />
+                  </div>
                   <h3 className="text-2xl font-display font-bold mb-4">{bonus.title}</h3>
                   <p className="text-[#002B7F]/80 font-medium leading-relaxed">{bonus.desc}</p>
                 </div>
               </FadeIn>
             ))}
+          </div>
+
+          {/* Mobile: carousel */}
+          <div className="lg:hidden mt-8">
+            <div className="overflow-hidden" ref={bonusEmblaRef}>
+              <div className="flex">
+                {bonuses.map((bonus, i) => (
+                  <div key={i} className="flex-[0_0_88%] min-w-0 mx-[6%] first:ml-[6%] last:mr-[6%]">
+                    <div className="bg-white rounded-3xl p-8 text-[#002B7F] relative mt-6 border-b-8 border-[#FFC400]">
+                      <div className="absolute -top-6 left-8 bg-[#FF7A00] text-white font-display font-bold px-4 py-2 rounded-xl shadow-lg rotate-[-3deg]">
+                        {bonus.num}
+                      </div>
+                      <div className="mb-6 mt-4 flex justify-center">
+                        <img src={bonus.image} alt={bonus.title} className="w-36 h-auto rounded-2xl shadow-md object-contain" />
+                      </div>
+                      <h3 className="text-xl font-display font-bold mb-3">{bonus.title}</h3>
+                      <p className="text-[#002B7F]/80 font-medium leading-relaxed text-sm">{bonus.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+            {/* Dot indicators */}
+            <div className="flex justify-center gap-2 mt-6">
+              {bonuses.map((_, i) => (
+                <button
+                  key={i}
+                  onClick={() => bonusEmblaApi?.scrollTo(i)}
+                  className={`w-2.5 h-2.5 rounded-full transition-all ${i === bonusIndex ? 'bg-[#FFC400] w-6' : 'bg-white/40'}`}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </section>
