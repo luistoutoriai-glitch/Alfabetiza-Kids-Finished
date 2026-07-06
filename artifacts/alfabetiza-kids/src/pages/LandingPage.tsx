@@ -118,8 +118,8 @@ export default function LandingPage() {
     if (!bonusEmblaApi) return;
     const onSelect = () => setBonusIndex(bonusEmblaApi.selectedScrollSnap());
     bonusEmblaApi.on('select', onSelect);
-    let interval = setInterval(() => bonusEmblaApi.scrollNext(), 3000);
-    const pause = () => { clearInterval(interval); interval = setTimeout(() => { clearInterval(interval); interval = setInterval(() => bonusEmblaApi.scrollNext(), 3000); }, 4000) as unknown as ReturnType<typeof setInterval>; };
+    let interval = setInterval(() => bonusEmblaApi.scrollNext(), 6000);
+    const pause = () => { clearInterval(interval); interval = setTimeout(() => { clearInterval(interval); interval = setInterval(() => bonusEmblaApi.scrollNext(), 6000); }, 5000) as unknown as ReturnType<typeof setInterval>; };
     bonusEmblaApi.on('pointerDown', pause);
     return () => { clearInterval(interval); bonusEmblaApi.off('select', onSelect); bonusEmblaApi.off('pointerDown', pause); };
   }, [bonusEmblaApi]);
