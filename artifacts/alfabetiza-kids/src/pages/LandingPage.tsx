@@ -12,6 +12,7 @@ import fotoPsicopedagoga from '@assets/image_1783325684622.png';
 import fotoProfessoraHero from '@assets/image_1783326285174.png';
 import fotoMaeCrianca from '@assets/image_1783360676245.png';
 import fichasSilabicas from '@assets/image_1783361140901.png';
+import kitReforco from '@assets/image_1783361336205.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -322,7 +323,7 @@ export default function LandingPage() {
                 num: "BÔNUS 2",
                 title: "Kit de Reforço da Alfabetização",
                 desc: "Atividades extras para reforçar leitura, escrita, sons, coordenação motora e reconhecimento de palavras.",
-                image: null
+                image: kitReforco
               },
               {
                 num: "BÔNUS 3",
