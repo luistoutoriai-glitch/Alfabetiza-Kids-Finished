@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
+import productMockup from '@assets/image_1783323107462.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -72,7 +73,6 @@ function useCountdown(initialMinutes: number) {
 }
 
 export default function LandingPage() {
-  const [isScrolled, setIsScrolled] = useState(false);
   const { minutes, seconds } = useCountdown(15);
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
 
@@ -84,37 +84,8 @@ export default function LandingPage() {
     if (emblaApi) emblaApi.scrollNext();
   }, [emblaApi]);
 
-  // Handle sticky header
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 300);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   return (
     <div className="min-h-screen bg-[#FFF9EF] font-sans text-[#002B7F] overflow-x-hidden">
-      {/* Sticky Header */}
-      <div 
-        className={`fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md z-50 transition-transform duration-300 shadow-md ${
-          isScrolled ? 'translate-y-0' : '-translate-y-full'
-        }`}
-      >
-        <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-2 text-[#002B7F] font-display font-bold text-xl">
-            <BookOpen className="w-6 h-6 text-[#00B8B0]" />
-            Alfabetiza Kids
-          </div>
-          <button 
-            onClick={scrollToOferta}
-            className="bg-[#0077E6] text-white font-display font-bold px-4 py-2 rounded-full text-sm hover:bg-[#0060ba] transition-colors"
-          >
-            ADQUIRIR AGORA
-          </button>
-        </div>
-      </div>
-
       {/* Section 1 — Hero */}
       <section className="pt-8 pb-16 md:pt-16 md:pb-24 px-4 relative overflow-hidden">
         {/* Background blobs */}
@@ -157,22 +128,13 @@ export default function LandingPage() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="relative w-full max-w-4xl mx-auto aspect-[16/10] md:aspect-[21/9] bg-gradient-to-br from-[#00B8B0]/20 via-[#0077E6]/10 to-[#FFC400]/20 rounded-3xl border-4 border-white shadow-2xl overflow-hidden flex flex-col items-center justify-center p-8 text-center mb-10 group"
+            className="relative w-full max-w-2xl mx-auto mb-10"
           >
-            <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
-            <div className="relative z-10 transform group-hover:scale-105 transition-transform duration-500">
-              <div className="flex justify-center mb-4">
-                <Pencil className="w-16 h-16 text-[#FF7A00] -rotate-12" />
-                <BookOpen className="w-20 h-20 text-[#0077E6] z-10" />
-                <Star className="w-12 h-12 text-[#FFC400] rotate-12" />
-              </div>
-              <p className="font-display font-bold text-xl md:text-2xl text-[#002B7F] max-w-md mx-auto bg-white/80 backdrop-blur px-6 py-4 rounded-2xl shadow-sm">
-                📦 MOCKUP DO PRODUTO AQUI
-                <span className="block text-sm font-sans font-normal text-[#002B7F]/70 mt-2">
-                  Inserir imagem do caderno em PDF, páginas impressas, fichas, lápis e elementos da marca Alfabetiza Kids.
-                </span>
-              </p>
-            </div>
+            <img
+              src={productMockup}
+              alt="Kit Grafismo Fonético Alfabetiza Kids — Atividades de Grafismo"
+              className="w-full h-auto rounded-3xl shadow-2xl"
+            />
           </motion.div>
 
           <motion.div
@@ -375,7 +337,12 @@ export default function LandingPage() {
                   Ideal para quem deseja começar com o material principal de grafismo e trabalhar coordenação motora, traçado e escrita.
                 </p>
                 <div className="mb-8">
-                  <span className="text-5xl font-display font-extrabold text-[#002B7F]">R$14,90</span>
+                  <p className="text-sm text-gray-400 font-medium mb-1">
+                    De: <span className="line-through">R$29,90</span>
+                  </p>
+                  <p className="text-base font-semibold text-[#002B7F]/60 mb-0.5">Por:</p>
+                  <span className="text-5xl font-display font-extrabold text-[#00A651]">R$14,90</span>
+                  <p className="text-xs text-gray-400 mt-2 font-medium">Preço promocional por tempo limitado</p>
                 </div>
                 <ul className="space-y-4 mb-8 flex-grow">
                   {[
@@ -412,7 +379,12 @@ export default function LandingPage() {
                   A opção mais completa para trabalhar grafismo, fonética, sílabas e ainda receber todos os bônus especiais.
                 </p>
                 <div className="mb-8 bg-[#0077E6]/5 -mx-8 px-8 py-6 border-y border-[#0077E6]/10">
-                  <span className="text-6xl font-display font-extrabold text-[#002B7F]">R$27,90</span>
+                  <p className="text-sm text-gray-400 font-medium mb-1">
+                    De: <span className="line-through">R$57,90</span>
+                  </p>
+                  <p className="text-base font-semibold text-[#002B7F]/60 mb-0.5">Por:</p>
+                  <span className="text-6xl font-display font-extrabold text-[#00A651]">R$27,90</span>
+                  <p className="text-xs text-gray-400 mt-2 font-medium">Preço promocional por tempo limitado</p>
                 </div>
                 <ul className="space-y-4 mb-8 flex-grow">
                   {[
