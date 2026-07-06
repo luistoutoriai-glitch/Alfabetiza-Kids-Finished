@@ -1,0 +1,76 @@
+Faça uma alteração na seção de bônus da página de vendas do Alfabetiza Kids.
+
+Quero aumentar o valor percebido dos bônus do Kit Completo adicionando um comparativo visual de valor em cada card de bônus.
+
+Importante:
+Os bônus NÃO serão vendidos individualmente.
+Não criar botão de compra separado para os bônus.
+Não criar link individual para os bônus.
+Eles devem aparecer apenas como materiais inclusos gratuitamente no Kit Completo.
+
+Em cada card de bônus, adicionar uma área de valor com o seguinte formato:
+
+Valor de referência: R$XX,XX
+GRÁTIS no Kit Completo
+
+O valor de referência deve aparecer menor, em cinza e riscado.
+A frase “GRÁTIS no Kit Completo” deve aparecer em destaque, usando verde ou amarelo, mantendo harmonia com a identidade visual da marca.
+
+Usar os seguintes valores de referência:
+
+BÔNUS 1: Fichas Silábicas Extras
+Valor de referência: R$29,90
+GRÁTIS no Kit Completo
+
+BÔNUS 2: Kit de Reforço da Alfabetização
+Valor de referência: R$39,90
+GRÁTIS no Kit Completo
+
+BÔNUS 3: Atividades Lúdicas de Fixação
+Valor de referência: R$39,90
+GRÁTIS no Kit Completo
+
+BÔNUS 4: Certificado Pequeno Leitor
+Valor de referência: R$14,90
+GRÁTIS no Kit Completo
+
+BÔNUS 5: Guia de Rotina Alfabetiza Kids
+Valor de referência: R$19,90
+GRÁTIS no Kit Completo
+
+Abaixo do carrossel ou da grade de bônus, adicionar uma frase de reforço:
+
+Ao escolher o Kit Completo, você recebe mais de R$140 em materiais extras sem pagar nada a mais por eles.
+
+Também pode usar uma variação mais curta:
+
+Mais de R$140 em bônus inclusos gratuitamente no Kit Completo.
+
+Estilo visual:
+- Preço de referência em cinza, menor e riscado
+- “GRÁTIS no Kit Completo” em destaque
+- Usar verde para transmitir economia ou amarelo para combinar com a marca
+- Manter os cards limpos, bonitos e fáceis de ler no mobile
+- Não deixar a área de preço poluída
+- Manter bordas arredondadas, sombra suave e identidade visual Alfabetiza Kids
+
+Manter a seção em carrossel, se já estiver configurada:
+- 1 bônus por vez no mobile
+- Troca automática a cada 3 segundos
+- Permitir arrastar manualmente
+- Indicadores abaixo do carrossel
+
+No desktop:
+- Manter o layout mais harmônico possível, seja em carrossel ou cards lado a lado
+
+Objetivo:
+- Aumentar o valor percebido do Kit Completo
+- Mostrar que os bônus são materiais extras inclusos
+- Reforçar que o cliente recebe mais valor sem pagar a mais
+- Deixar claro que os bônus fazem parte apenas do Kit Completo
+
+Não alterar os preços dos kits.
+Não alterar os botões.
+Todos os botões devem continuar com o texto:
+
+ADQUIRIR AGORA

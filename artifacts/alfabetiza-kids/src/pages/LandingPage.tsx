@@ -93,31 +93,36 @@ const bonuses = [
     num: "BÔNUS 1",
     title: "Fichas Silábicas Extras",
     desc: "Fichas prontas para trabalhar sílabas simples e ajudar a criança a formar palavrinhas com mais facilidade.",
-    image: fichasSilabicas
+    image: fichasSilabicas,
+    value: "R$29,90"
   },
   {
     num: "BÔNUS 2",
     title: "Kit de Reforço da Alfabetização",
     desc: "Atividades extras para reforçar leitura, escrita, sons, coordenação motora e reconhecimento de palavras.",
-    image: kitReforco
+    image: kitReforco,
+    value: "R$39,90"
   },
   {
     num: "BÔNUS 3",
     title: "Atividades Lúdicas de Fixação",
     desc: "Exercícios divertidos para manter a criança interessada e reforçar o aprendizado de forma leve e prática.",
-    image: atividadesLudicas
+    image: atividadesLudicas,
+    value: "R$39,90"
   },
   {
     num: "BÔNUS 4",
     title: "Certificado Pequeno Leitor",
     desc: "Um certificado pronto para imprimir e entregar quando a criança finalizar as atividades, criando uma sensação de conquista, orgulho e motivação pelo aprendizado.",
-    image: certificadoPequenoLeitor
+    image: certificadoPequenoLeitor,
+    value: "R$14,90"
   },
   {
     num: "BÔNUS 5",
     title: "Guia de Rotina Alfabetiza Kids",
     desc: "Um passo a passo simples para aplicar o material em poucos minutos por dia, ajudando a organizar as atividades e tornar o aprendizado mais constante, leve e produtivo.",
-    image: guiaRotina
+    image: guiaRotina,
+    value: "R$19,90"
   }
 ];
 
@@ -360,19 +365,23 @@ export default function LandingPage() {
             </div>
           </FadeIn>
 
-          {/* Desktop: 3 columns */}
-          <div className="hidden lg:grid lg:grid-cols-3 gap-8">
+          {/* Desktop: columns */}
+          <div className="hidden lg:grid lg:grid-cols-3 xl:grid-cols-5 gap-6">
             {bonuses.map((bonus, i) => (
               <FadeIn key={i} delay={i * 0.1}>
-                <div className="bg-white rounded-3xl p-8 text-[#002B7F] h-full relative mt-6 border-b-8 border-[#FFC400]">
-                  <div className="absolute -top-6 left-8 bg-[#FF7A00] text-white font-display font-bold px-4 py-2 rounded-xl shadow-lg rotate-[-3deg]">
+                <div className="bg-white rounded-3xl p-6 text-[#002B7F] h-full relative mt-6 border-b-8 border-[#FFC400] flex flex-col">
+                  <div className="absolute -top-6 left-6 bg-[#FF7A00] text-white font-display font-bold px-3 py-1.5 text-sm rounded-xl shadow-lg rotate-[-3deg]">
                     {bonus.num}
                   </div>
-                  <div className="mb-6 mt-4 flex justify-center">
-                    <img src={bonus.image} alt={bonus.title} className="w-36 h-auto rounded-2xl shadow-md object-contain" />
+                  <div className="mb-4 mt-4 flex justify-center">
+                    <img src={bonus.image} alt={bonus.title} className="w-28 h-auto rounded-2xl shadow-md object-contain" />
                   </div>
-                  <h3 className="text-2xl font-display font-bold mb-4">{bonus.title}</h3>
-                  <p className="text-[#002B7F]/80 font-medium leading-relaxed">{bonus.desc}</p>
+                  <h3 className="text-lg font-display font-bold mb-2">{bonus.title}</h3>
+                  <p className="text-[#002B7F]/75 text-sm leading-relaxed flex-1">{bonus.desc}</p>
+                  <div className="mt-4 pt-3 border-t border-gray-100">
+                    <p className="text-gray-400 text-xs line-through">Valor de referência: {bonus.value}</p>
+                    <p className="text-[#00A651] font-display font-bold text-sm mt-0.5">✅ GRÁTIS no Kit Completo</p>
+                  </div>
                 </div>
               </FadeIn>
             ))}
@@ -393,6 +402,10 @@ export default function LandingPage() {
                       </div>
                       <h3 className="text-xl font-display font-bold mb-3">{bonus.title}</h3>
                       <p className="text-[#002B7F]/80 font-medium leading-relaxed text-sm">{bonus.desc}</p>
+                      <div className="mt-5 pt-4 border-t border-gray-100">
+                        <p className="text-gray-400 text-xs line-through">Valor de referência: {bonus.value}</p>
+                        <p className="text-[#00A651] font-display font-bold text-sm mt-1">✅ GRÁTIS no Kit Completo</p>
+                      </div>
                     </div>
                   </div>
                 ))}
