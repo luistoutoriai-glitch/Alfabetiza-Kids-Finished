@@ -103,35 +103,49 @@ export default function LandingPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-4xl md:text-6xl font-display font-extrabold text-[#002B7F] leading-[1.1] mb-6"
           >
-            Ajude seu filho a aprender letras, sons e palavrinhas de forma <span className="text-[#0077E6] inline-block -rotate-2 bg-[#FFC400]/20 px-2 rounded-lg">leve e divertida</span>
+            Ajude seu filho a praticar letras, traçados e coordenação motora com{' '}
+            <span className="text-[#0077E6] inline-block -rotate-1 bg-[#FFC400]/20 px-2 rounded-lg">atividades prontas para imprimir</span>
           </motion.h1>
 
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-lg md:text-xl text-[#002B7F]/80 max-w-3xl mx-auto mb-10 leading-relaxed font-medium"
+            className="text-lg md:text-xl text-[#002B7F]/80 max-w-3xl mx-auto mb-8 leading-relaxed font-medium"
           >
-            Com o Kit Grafismo Fonético Alfabetiza Kids, a criança pratica coordenação motora, leitura, escrita, sílabas e formação de palavras com atividades simples para imprimir e usar em casa ou na escola.
+            Com o Alfabetiza Kids, a criança desenvolve grafismo, escrita, coordenação motora, sons e primeiras palavrinhas com um material educativo, visual e divertido para usar em casa ou na escola.
           </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2 }}
+            className="flex flex-wrap justify-center gap-3 mb-10"
+          >
+            {['📄 PDF pronto para imprimir', '⚡ Receba na hora', '🏫 Use em casa ou na escola'].map((badge) => (
+              <span key={badge} className="bg-white border border-[#00B8B0]/30 text-[#002B7F] font-semibold text-sm px-4 py-2 rounded-full shadow-sm">
+                {badge}
+              </span>
+            ))}
+          </motion.div>
 
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
+            transition={{ delay: 0.3 }}
             className="relative w-full max-w-2xl mx-auto mb-10"
           >
             <img
               src={productMockup}
               alt="Kit Grafismo Fonético Alfabetiza Kids — Atividades de Grafismo"
-              className="w-full h-auto rounded-3xl shadow-2xl"
+              className="w-full h-auto rounded-3xl shadow-2xl border border-white/60"
             />
           </motion.div>
 
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.4 }}
+            transition={{ delay: 0.5 }}
           >
             <CtaButton className="text-2xl px-12 py-6 w-full md:w-auto" />
             <p className="mt-4 text-sm font-medium text-[#002B7F]/60 flex items-center justify-center gap-2">
@@ -146,56 +160,64 @@ export default function LandingPage() {
       <section className="py-20 px-4 bg-white relative">
         <div className="max-w-6xl mx-auto">
           <FadeIn>
-            <h2 className="text-3xl md:text-5xl font-display font-bold text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-display font-bold text-center mb-4">
               O que você vai receber
             </h2>
+            <p className="text-center text-base md:text-lg text-[#002B7F]/70 font-medium max-w-2xl mx-auto mb-12 leading-relaxed">
+              Você recebe um material digital completo, com capa profissional, páginas organizadas e atividades prontas para imprimir e aplicar com a criança.
+            </p>
           </FadeIn>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
-                icon: Pencil,
-                title: "Caderno de Grafismo",
-                desc: "Atividades para melhorar o traçado, a coordenação motora fina e o controle da escrita.",
+                emoji: "📘",
+                title: "Caderno de Grafismo com Capa Profissional",
+                desc: "Material em PDF com capa personalizada, páginas organizadas e atividades prontas para imprimir.",
                 color: "text-[#FF7A00]",
-                bg: "bg-[#FF7A00]/10"
+                bg: "bg-[#FF7A00]/10",
+                border: "border-[#FF7A00]/20"
               },
               {
-                icon: Type,
-                title: "Atividades Fonéticas",
-                desc: "Exercícios para ajudar a criança a conectar sons, sílabas e palavrinhas.",
+                emoji: "✏️",
+                title: "Atividades de Grafismo",
+                desc: "Exercícios para trabalhar traçado, coordenação motora fina e controle da escrita.",
                 color: "text-[#0077E6]",
-                bg: "bg-[#0077E6]/10"
+                bg: "bg-[#0077E6]/10",
+                border: "border-[#0077E6]/20"
               },
               {
-                icon: Star,
-                title: "Fichas Interativas",
-                desc: "Atividades lúdicas e visuais para prender a atenção da criança durante o aprendizado.",
-                color: "text-[#FFC400]",
-                bg: "bg-[#FFC400]/10"
-              },
-              {
-                icon: Puzzle,
-                title: "Montagem de Palavras",
-                desc: "Exercícios para formar palavras, reconhecer sílabas e desenvolver a leitura de forma prática.",
+                emoji: "🔤",
+                title: "Atividades Fonéticas",
+                desc: "Atividades para ajudar a criança a reconhecer sons, sílabas e primeiras palavrinhas.",
                 color: "text-[#00B8B0]",
-                bg: "bg-[#00B8B0]/10"
+                bg: "bg-[#00B8B0]/10",
+                border: "border-[#00B8B0]/20"
               },
               {
-                icon: Printer,
-                title: "Material em PDF",
-                desc: "O cliente recebe tudo em formato digital, pronto para imprimir e usar.",
+                emoji: "🧩",
+                title: "Fichas Interativas",
+                desc: "Recursos visuais e lúdicos para deixar o aprendizado mais leve e divertido.",
+                color: "text-[#FFC400]",
+                bg: "bg-[#FFC400]/10",
+                border: "border-[#FFC400]/30"
+              },
+              {
+                emoji: "📝",
+                title: "Montagem de Palavras",
+                desc: "Exercícios práticos para formar palavras e reforçar o processo de alfabetização.",
                 color: "text-[#FF6B8A]",
-                bg: "bg-[#FF6B8A]/10"
+                bg: "bg-[#FF6B8A]/10",
+                border: "border-[#FF6B8A]/20"
               }
             ].map((item, i) => (
-              <FadeIn key={i} delay={i * 0.1}>
-                <div className="bg-[#FFF9EF] p-8 rounded-3xl border-2 border-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] h-full hover:-translate-y-1 transition-transform duration-300">
-                  <div className={`w-16 h-16 rounded-2xl ${item.bg} flex items-center justify-center mb-6`}>
-                    <item.icon className={`w-8 h-8 ${item.color}`} />
+              <FadeIn key={i} delay={i * 0.08}>
+                <div className={`bg-[#FFF9EF] p-7 rounded-3xl border ${item.border} shadow-md h-full hover:-translate-y-1 transition-transform duration-300`}>
+                  <div className={`w-14 h-14 rounded-2xl ${item.bg} flex items-center justify-center mb-5 text-2xl`}>
+                    {item.emoji}
                   </div>
-                  <h3 className="text-xl font-display font-bold mb-3">{item.title}</h3>
-                  <p className="text-[#002B7F]/80 font-medium leading-relaxed">
+                  <h3 className="text-lg md:text-xl font-display font-bold mb-3 text-[#002B7F] leading-snug">{item.title}</h3>
+                  <p className="text-[#002B7F]/75 font-medium leading-relaxed text-sm md:text-base">
                     {item.desc}
                   </p>
                 </div>
@@ -360,15 +382,19 @@ export default function LandingPage() {
 
             {/* Card Kit Completo */}
             <FadeIn delay={0.2}>
-              <div className="bg-white rounded-3xl p-8 md:p-10 border-4 border-[#0077E6] shadow-2xl relative h-full flex flex-col transform md:-translate-y-4">
+              <div className="bg-gradient-to-b from-[#EEF6FF] to-white rounded-3xl p-8 md:p-10 border-4 border-[#0077E6] shadow-2xl relative h-full flex flex-col transform md:-translate-y-4">
                 <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-[#FFC400] text-[#002B7F] px-6 py-1.5 rounded-full font-display font-extrabold text-sm tracking-wider shadow-md whitespace-nowrap">
-                  ⭐ MAIS VANTAJOSO
+                  ⭐ MELHOR ESCOLHA
                 </div>
-                
-                <h3 className="text-3xl font-display font-bold text-[#0077E6] mb-2 mt-2">Kit Completo</h3>
-                <p className="text-sm text-[#002B7F]/70 font-medium h-16 mb-6">
+
+                <h3 className="text-3xl font-display font-bold text-[#0077E6] mb-1 mt-2">Kit Completo</h3>
+                <p className="text-xs font-bold text-[#00A651] mb-2">Mais vantajoso para alfabetização completa</p>
+                <p className="text-sm text-[#002B7F]/70 font-medium h-16 mb-4">
                   A opção mais completa para quem deseja trabalhar grafismo, fonética, sílabas, fichas interativas, montagem de palavras e ainda receber todos os bônus especiais.
                 </p>
+                <div className="bg-[#FFC400]/15 border border-[#FFC400]/40 rounded-xl px-4 py-2.5 mb-2 text-sm font-bold text-[#002B7F] text-center">
+                  🎯 Por apenas R$13 a mais, você leva o material completo + todos os bônus especiais.
+                </div>
                 <div className="mb-8 bg-[#0077E6]/5 -mx-8 px-8 py-6 border-y border-[#0077E6]/10">
                   <p className="text-sm text-gray-400 font-medium mb-1">
                     De: <span className="line-through">R$57,90</span>
@@ -591,8 +617,19 @@ export default function LandingPage() {
         </div>
       </section>
 
+      {/* Mobile Fixed CTA Button */}
+      <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden px-4 pb-4 pt-2 bg-gradient-to-t from-white/95 to-transparent pointer-events-none">
+        <motion.button
+          whileTap={{ scale: 0.97 }}
+          onClick={scrollToOferta}
+          className="pointer-events-auto w-full bg-[#0077E6] text-white font-display font-bold text-lg py-4 rounded-2xl shadow-[0_4px_20px_rgba(0,119,230,0.4)] flex items-center justify-center gap-2"
+        >
+          ADQUIRIR AGORA
+        </motion.button>
+      </div>
+
       {/* Section 10 — Footer */}
-      <footer className="bg-[#002B7F] py-12 px-4 text-white">
+      <footer className="bg-[#002B7F] py-12 px-4 text-white pb-24 md:pb-12">
         <div className="max-w-6xl mx-auto flex flex-col items-center text-center">
           <div className="flex items-center gap-2 font-display font-bold text-2xl mb-8">
             <BookOpen className="w-8 h-8 text-[#00B8B0]" />
