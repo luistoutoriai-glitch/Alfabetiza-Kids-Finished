@@ -481,9 +481,28 @@ export default function LandingPage() {
                       <span className="font-medium text-[#002B7F]/80">{item}</span>
                     </li>
                   ))}
-                  <li className="flex items-start gap-3 opacity-50 mt-4 pt-4 border-t border-gray-100">
-                    <span className="font-medium text-[#002B7F]">Não inclui os bônus especiais.</span>
-                  </li>
+                  <div className="mt-4 pt-4 border-t border-gray-100">
+                    <p className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3 flex items-center gap-1.5">
+                      <span className="text-red-400">🔒</span> Não incluso no Kit Essencial:
+                    </p>
+                    <ul className="space-y-2">
+                      {[
+                        "Fichas Silábicas Extras",
+                        "Kit de Reforço da Alfabetização",
+                        "Atividades Lúdicas de Fixação",
+                        "Certificado Pequeno Leitor",
+                        "Guia de Rotina Alfabetiza Kids"
+                      ].map((item, i) => (
+                        <li key={i} className="flex items-center gap-2 opacity-50">
+                          <span className="text-red-400 text-xs shrink-0">❌</span>
+                          <span className="text-xs text-gray-400 line-through">{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="text-xs text-[#0077E6] font-semibold mt-3 text-center">
+                      Desbloqueie todos os bônus escolhendo o Kit Completo.
+                    </p>
+                  </div>
                 </ul>
                 <button className="w-full bg-[#002B7F]/10 text-[#002B7F] hover:bg-[#002B7F]/20 font-display font-bold text-lg px-8 py-4 rounded-xl transition-colors">
                   ADQUIRIR AGORA
@@ -534,15 +553,15 @@ export default function LandingPage() {
                       <Gift className="w-5 h-5" /> Bônus Inclusos:
                     </p>
                     {[
-                      "Bônus 1: Fichas Silábicas Extras",
-                      "Bônus 2: Kit de Reforço da Alfabetização",
-                      "Bônus 3: Atividades Lúdicas de Fixação",
-                      "Bônus 4: Certificado Pequeno Leitor",
-                      "Bônus 5: Guia de Rotina Alfabetiza Kids"
+                      "Fichas Silábicas Extras",
+                      "Kit de Reforço da Alfabetização",
+                      "Atividades Lúdicas de Fixação",
+                      "Certificado Pequeno Leitor",
+                      "Guia de Rotina Alfabetiza Kids"
                     ].map((item, i) => (
                       <li key={i} className="flex items-start gap-3">
-                        <CheckCircle2 className="w-5 h-5 text-[#FF7A00] shrink-0 mt-0.5" />
-                        <span className="font-bold text-[#002B7F]/90">{item}</span>
+                        <CheckCircle2 className="w-5 h-5 text-[#00A651] shrink-0 mt-0.5" />
+                        <span className="font-bold text-[#002B7F]/90">✅ {item}</span>
                       </li>
                     ))}
                   </div>
