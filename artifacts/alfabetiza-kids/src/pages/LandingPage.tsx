@@ -4,6 +4,7 @@ import productMockup from '@assets/image_1783323107462.png';
 import fichasInterativas from '@assets/fichas_interativas_1783324224158.png';
 import kitGrafismo from '@assets/kit_grafismo_1783324355066.png';
 import montagemPalavras from '@assets/image_1783324566568.png';
+import atividadesFoneticas from '@assets/image_1783324764973.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -464,7 +465,7 @@ export default function LandingPage() {
                 {[
                   { title: "Mockup da capa do Kit Grafismo Fonético", color: "bg-[#002B7F]", icon: BookOpen, image: kitGrafismo },
                   { title: "Página de atividade de grafismo", color: "bg-[#FF7A00]", icon: Pencil },
-                  { title: "Atividade fonética com sons e sílabas", color: "bg-[#0077E6]", icon: Type },
+                  { title: "Atividade fonética com sons e sílabas", color: "bg-[#0077E6]", icon: Type, image: atividadesFoneticas },
                   { title: "Fichas interativas para alfabetização", color: "bg-[#FFC400]", icon: Star, image: fichasInterativas },
                   { title: "Exercício de montagem de palavras", color: "bg-[#00B8B0]", icon: Puzzle, image: montagemPalavras }
                 ].map((slide, i) => (
