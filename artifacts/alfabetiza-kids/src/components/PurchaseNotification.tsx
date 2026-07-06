@@ -10,7 +10,7 @@ const clientes = [
   'Daniela', 'Cristina', 'Tatiane', 'Andréa', 'Simone',
 ];
 
-const planos = ['Oferta Básica', 'Oferta Premium'];
+const planos = ['Kit Essencial', 'Kit Completo'];
 
 function getRandom<T>(arr: T[]): T {
   return arr[Math.floor(Math.random() * arr.length)];
@@ -49,7 +49,7 @@ export default function PurchaseNotification() {
     const delay = Math.random() * 3000 + 2000;
     const timeout = setTimeout(() => {
       mostrar();
-      const interval = setInterval(mostrar, Math.random() * 8000 + 7000);
+      const interval = setInterval(mostrar, Math.random() * 6000 + 14000);
       setContador(interval as unknown as number);
     }, delay);
 

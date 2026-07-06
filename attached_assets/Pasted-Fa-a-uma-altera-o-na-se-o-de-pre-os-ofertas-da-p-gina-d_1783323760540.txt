@@ -1,0 +1,82 @@
+Faça uma alteração na seção de preços/ofertas da página de vendas do Alfabetiza Kids.
+
+Quero substituir os nomes atuais dos cards:
+
+- “Oferta Básica”
+- “Oferta Premium”
+
+Por nomes mais bonitos, educativos e profissionais.
+
+Altere para:
+
+1. Kit Essencial
+2. Kit Completo
+
+O objetivo é deixar a página com uma comunicação mais leve, infantil, educativa e menos agressiva de venda.
+
+No primeiro card, use:
+
+KIT ESSENCIAL
+
+De R$29,90
+Por R$14,90
+
+Descrição:
+Ideal para quem deseja começar com o caderno principal de grafismo, trabalhando coordenação motora, traçado e escrita com a criança.
+
+Inclui:
+
+✅ Caderno de Grafismo em PDF
+✅ Atividades para traçado
+✅ Exercícios de coordenação motora fina
+✅ Material pronto para imprimir
+✅ Acesso digital
+
+Não inclui os bônus especiais.
+
+Botão:
+ADQUIRIR AGORA
+
+No segundo card, use:
+
+KIT COMPLETO
+
+De R$57,90
+Por R$27,90
+
+Descrição:
+A opção mais completa para quem deseja trabalhar grafismo, fonética, sílabas, fichas interativas, montagem de palavras e ainda receber todos os bônus especiais.
+
+Inclui:
+
+✅ Caderno de Grafismo em PDF
+✅ Atividades Fonéticas
+✅ Fichas Interativas
+✅ Montagem de Palavras
+✅ Material pronto para imprimir
+✅ Acesso digital
+✅ Bônus 1: Fichas Silábicas Extras
+✅ Bônus 2: Kit de Reforço da Alfabetização
+✅ Bônus 3: Atividades Lúdicas de Fixação
+
+Adicionar um selo chamativo no card do Kit Completo com o texto:
+
+MELHOR ESCOLHA
+
+Ou, se combinar melhor com o layout:
+
+MAIS VANTAJOSO
+
+O card do Kit Completo deve continuar com mais destaque visual do que o Kit Essencial, usando borda colorida, sombra mais forte, selo chamativo e fundo levemente destacado.
+
+No mobile, manter o Kit Essencial primeiro e o Kit Completo logo abaixo.
+
+No desktop, exibir os dois cards lado a lado, com o Kit Essencial à esquerda e o Kit Completo à direita.
+
+O objetivo é fazer o cliente comparar as duas opções e perceber que o Kit Completo entrega muito mais valor por pouca diferença de preço.
+
+Mantenha a identidade visual da marca Alfabetiza Kids, usando as cores da logo: azul escuro, azul vivo, verde água, amarelo, laranja, branco e creme claro.
+
+Todos os botões devem continuar com o texto:
+
+ADQUIRIR AGORA

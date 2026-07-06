@@ -260,7 +260,7 @@ export default function LandingPage() {
             <div className="text-center mb-16">
               <div className="inline-flex items-center gap-2 bg-[#FFC400] text-[#002B7F] px-4 py-1.5 rounded-full font-bold text-sm mb-6 shadow-lg">
                 <Star className="w-4 h-4 fill-current" />
-                Bônus exclusivos liberados na Oferta Premium
+                Bônus exclusivos liberados no Kit Completo
               </div>
               <h2 className="text-3xl md:text-5xl font-display font-bold text-white max-w-3xl mx-auto leading-tight">
                 🎁 Você também recebe bônus especiais para potencializar o aprendizado
@@ -331,12 +331,12 @@ export default function LandingPage() {
           </FadeIn>
 
           <div className="grid md:grid-cols-2 gap-8 items-start">
-            {/* Card Oferta Básica */}
+            {/* Card Kit Essencial */}
             <FadeIn delay={0.1}>
               <div className="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm relative h-full flex flex-col">
-                <h3 className="text-2xl font-display font-bold text-[#002B7F] mb-2">Oferta Básica</h3>
+                <h3 className="text-2xl font-display font-bold text-[#002B7F] mb-2">Kit Essencial</h3>
                 <p className="text-sm text-[#002B7F]/70 font-medium h-16 mb-6">
-                  Ideal para quem deseja começar com o material principal de grafismo e trabalhar coordenação motora, traçado e escrita.
+                  Ideal para quem deseja começar com o caderno principal de grafismo, trabalhando coordenação motora, traçado e escrita com a criança.
                 </p>
                 <div className="mb-8">
                   <p className="text-sm text-gray-400 font-medium mb-1">
@@ -369,16 +369,16 @@ export default function LandingPage() {
               </div>
             </FadeIn>
 
-            {/* Card Oferta Premium */}
+            {/* Card Kit Completo */}
             <FadeIn delay={0.2}>
               <div className="bg-white rounded-3xl p-8 md:p-10 border-4 border-[#0077E6] shadow-2xl relative h-full flex flex-col transform md:-translate-y-4">
                 <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-[#FFC400] text-[#002B7F] px-6 py-1.5 rounded-full font-display font-extrabold text-sm tracking-wider shadow-md whitespace-nowrap">
-                  ⭐ MELHOR ESCOLHA
+                  ⭐ MAIS VANTAJOSO
                 </div>
                 
-                <h3 className="text-3xl font-display font-bold text-[#0077E6] mb-2 mt-2">Oferta Premium</h3>
+                <h3 className="text-3xl font-display font-bold text-[#0077E6] mb-2 mt-2">Kit Completo</h3>
                 <p className="text-sm text-[#002B7F]/70 font-medium h-16 mb-6">
-                  A opção mais completa para trabalhar grafismo, fonética, sílabas e ainda receber todos os bônus especiais.
+                  A opção mais completa para quem deseja trabalhar grafismo, fonética, sílabas, fichas interativas, montagem de palavras e ainda receber todos os bônus especiais.
                 </p>
                 <div className="mb-8 bg-[#0077E6]/5 -mx-8 px-8 py-6 border-y border-[#0077E6]/10">
                   <p className="text-sm text-gray-400 font-medium mb-1">
@@ -582,7 +582,7 @@ export default function LandingPage() {
                 { q: "Como vou receber o produto?", a: "Logo após a confirmação do pagamento, você receberá um e-mail com o link para acessar e baixar o material." },
                 { q: "Preciso pagar frete?", a: "Não! Por ser um material digital, não há cobrança de frete. Você recebe tudo online, de forma imediata." },
                 { q: "Posso imprimir mais de uma vez?", a: "Sim! O arquivo PDF pode ser impresso quantas vezes você precisar, sem nenhuma limitação." },
-                { q: "Qual a diferença entre a Oferta Básica e a Oferta Premium?", a: "A Oferta Básica inclui o Caderno de Grafismo em PDF com atividades de traçado e coordenação motora. A Oferta Premium inclui todo o conteúdo da Básica mais as Atividades Fonéticas, Fichas Interativas, Montagem de Palavras e os 3 Bônus exclusivos." }
+                { q: "Qual a diferença entre o Kit Essencial e o Kit Completo?", a: "O Kit Essencial inclui o Caderno de Grafismo em PDF com atividades de traçado e coordenação motora. O Kit Completo inclui todo o conteúdo do Essencial mais as Atividades Fonéticas, Fichas Interativas, Montagem de Palavras e os 3 Bônus exclusivos." }
               ].map((faq, i) => (
                 <AccordionItem key={i} value={`item-${i}`} className="bg-white border border-gray-100 rounded-2xl px-6 py-2 shadow-sm">
                   <AccordionTrigger className="text-left font-display font-bold text-lg text-[#002B7F] hover:no-underline hover:text-[#0077E6]">
