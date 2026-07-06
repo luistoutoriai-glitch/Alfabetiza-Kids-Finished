@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Alfabetiza Kids — Kit Grafismo Fonético"
+version = "1.0.0"
+id = "artifacts/alfabetiza-kids"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19393
+
+[services.development]
+run = "pnpm --filter @workspace/alfabetiza-kids run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/alfabetiza-kids", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/alfabetiza-kids/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19393"
+BASE_PATH = "/"

@@ -1,0 +1,313 @@
+Crie uma página de vendas completa em Português-Brasil para a minha oferta: Kit Grafismo Fonético.
+
+O produto se chama Alfabetiza Kids e consiste em um material digital em PDF, pronto para imprimir, com atividades de grafismo, fonética, fichas interativas, sílabas e montagem de palavras, ajudando crianças em fase de alfabetização a desenvolverem leitura, escrita, coordenação motora e reconhecimento de sons de forma leve, prática e divertida.
+
+Também irei enviar a logo do produto. Use essa logo no site de forma harmoniosa, principalmente no topo/header, na primeira seção da página e também no rodapé. Não altere a logo, apenas encaixe no design.
+
+A identidade visual do site deve seguir a mesma paleta de cores da logo, com um visual infantil, educativo, alegre, profissional e confiável.
+
+Use como referência de cores:
+
+- Azul escuro para títulos e textos fortes
+- Azul vivo para botões e destaques
+- Verde água/turquesa para elementos de apoio
+- Amarelo/dourado para detalhes de atenção
+- Laranja para chamadas importantes e pontos de destaque
+- Branco e creme claro para fundo
+- Pequenos detalhes em rosa suave, se combinar com o layout
+
+Sugestão de paleta aproximada:
+
+- Azul escuro: #002B7F
+- Azul vivo: #0077E6
+- Verde água: #00B8B0
+- Amarelo: #FFC400
+- Laranja: #FF7A00
+- Fundo claro/creme: #FFF9EF
+- Branco: #FFFFFF
+- Rosa suave: #FF6B8A
+
+O design deve ser moderno, limpo, arredondado, com elementos visuais que remetam a aprendizado infantil, alfabetização, leitura, escrita, lápis, livros, letras, sílabas e atividades educativas.
+
+Use fontes arredondadas, amigáveis e de fácil leitura, como Nunito, Fredoka, Baloo 2 ou similares.
+
+A página precisa ser responsiva, funcionar bem no celular e ter botões chamativos com boa conversão.
+
+Todos os botões da página devem usar exatamente o texto:
+
+ADQUIRIR AGORA
+
+Lembrando: a página precisa estar em Português-Brasil e deve seguir exatamente esta estrutura:
+
+1ª Seção: Título, Subtítulo, Foto ou Vídeo, Botão Redirecionando Para a Seção de Ofertas.
+
+Crie uma chamada principal forte, mostrando que aprender a ler e escrever pode ser mais leve, divertido e prático para a criança.
+
+Inclua:
+
+- Logo Alfabetiza Kids no topo da página
+- Título chamativo
+- Subtítulo explicando o principal benefício do Kit Grafismo Fonético
+- Espaço para foto, vídeo ou mockup principal do produto
+- Botão redirecionando para a seção de ofertas
+
+Sugestão de título:
+Ajude seu filho a aprender letras, sons e palavrinhas de forma leve e divertida
+
+Sugestão de subtítulo:
+Com o Kit Grafismo Fonético Alfabetiza Kids, a criança pratica coordenação motora, leitura, escrita, sílabas e formação de palavras com atividades simples para imprimir e usar em casa ou na escola.
+
+Criar um campo visual de mockup nesta seção, com indicação de espaço para inserir futuramente uma imagem bonita do produto junto com a marca Alfabetiza Kids.
+
+Exemplo de campo:
+[MOCKUP DO PRODUTO AQUI]
+Inserir uma imagem mostrando o caderno em PDF, páginas impressas, fichas, lápis e elementos da marca Alfabetiza Kids.
+
+Botão:
+ADQUIRIR AGORA
+
+2ª Seção: O que você vai receber, fale pro cliente sobre o material que ele vai receber.
+
+Explique de forma clara e atrativa tudo que o cliente receberá ao comprar o material.
+
+Inclua itens como:
+
+✅ Caderno de Grafismo
+Atividades para melhorar o traçado, a coordenação motora fina e o controle da escrita.
+
+✅ Atividades Fonéticas
+Exercícios para ajudar a criança a conectar sons, sílabas e palavrinhas.
+
+✅ Fichas Interativas
+Atividades lúdicas e visuais para prender a atenção da criança durante o aprendizado.
+
+✅ Montagem de Palavras
+Exercícios para formar palavras, reconhecer sílabas e desenvolver a leitura de forma prática.
+
+✅ Material em PDF
+O cliente recebe tudo em formato digital, pronto para imprimir e usar.
+
+Nesta seção, criar também pequenos cards visuais para cada item, usando ícones infantis, bordas arredondadas, sombras suaves e cores da paleta da logo.
+
+3ª Seção: Por que escolher nosso material? Fale pro cliente os benefícios que ele vai ter.
+
+Crie uma seção explicando os principais benefícios do produto.
+
+Mostre que o cliente deve escolher esse material porque ele:
+
+- Ajuda no processo de alfabetização infantil
+- Estimula a leitura e a escrita de forma divertida
+- Trabalha coordenação motora, sons, sílabas e palavras
+- Pode ser usado em casa, escolas, reforço escolar e atendimentos pedagógicos
+- É simples de aplicar, mesmo para quem não tem experiência
+- Ajuda a criança a aprender sem pressão e sem tornar o estudo cansativo
+- É um material visual, prático e pronto para imprimir
+- Ajuda pais, mães e professores a criarem uma rotina de aprendizado mais leve
+
+A seção deve ter um visual acolhedor, com elementos como livros, letras, lápis, crianças aprendendo ou ilustrações educativas.
+
+4ª Seção: Bônus Especiais.
+
+Crie uma seção de bônus muito chamativa, com aparência de presente especial e alto valor percebido.
+
+A seção deve ter um título forte, como:
+
+Você também recebe bônus especiais para potencializar o aprendizado
+
+Ou:
+
+Bônus exclusivos liberados na oferta premium
+
+Estilize os bônus em cards grandes e atrativos, usando:
+
+- Ícones de presente
+- Selos de bônus
+- Cores vibrantes da logo
+- Bordas arredondadas
+- Destaques em amarelo e laranja
+- Pequenas etiquetas como “BÔNUS 1”, “BÔNUS 2” e “BÔNUS 3”
+- Sensação visual de pacote completo e valor agregado
+
+Crie 3 bônus relacionados ao Kit Grafismo Fonético:
+
+🎁 Bônus 1: Fichas Silábicas Extras
+Fichas prontas para trabalhar sílabas simples e ajudar a criança a formar palavrinhas com mais facilidade.
+
+🎁 Bônus 2: Kit de Reforço da Alfabetização
+Atividades extras para reforçar leitura, escrita, sons, coordenação motora e reconhecimento de palavras.
+
+🎁 Bônus 3: Atividades Lúdicas de Fixação
+Exercícios divertidos para manter a criança interessada e reforçar o aprendizado de forma leve e prática.
+
+Importante:
+Deixe claro que os bônus fazem parte da Oferta Premium.
+
+5ª Seção: Seção da oferta, com temporizador de oferta limitada de 15 minutos.
+
+Crie uma seção de oferta com duas opções em formato de cards:
+
+- Oferta Básica
+- Oferta Premium
+
+A seção deve ter um temporizador de oferta limitada de 15 minutos no topo ou próximo aos cards.
+
+Inclua a frase:
+
+Oferta especial disponível por tempo limitado. Após 15 minutos, o valor promocional pode sair do ar.
+
+Crie os dois cards da seguinte forma:
+
+CARD 1 — OFERTA BÁSICA
+
+Nome:
+Oferta Básica
+
+Preço:
+R$14,90
+
+Descrição:
+Ideal para quem deseja começar com o material principal de grafismo e trabalhar coordenação motora, traçado e escrita com a criança.
+
+Inclui:
+
+✅ Caderno de Grafismo em PDF
+✅ Atividades para traçado
+✅ Exercícios de coordenação motora fina
+✅ Material pronto para imprimir
+✅ Acesso digital
+
+Não inclui os bônus especiais.
+
+Botão:
+ADQUIRIR AGORA
+
+Visual:
+Este card deve ser bonito, simples e confiável, mas sem tanto destaque quanto a oferta premium.
+
+CARD 2 — OFERTA PREMIUM
+
+Nome:
+Oferta Premium
+
+Preço:
+R$27,90
+
+Descrição:
+A opção mais completa para quem deseja trabalhar grafismo, fonética, sílabas, fichas interativas, montagem de palavras e ainda receber todos os bônus especiais.
+
+Inclui:
+
+✅ Caderno de Grafismo em PDF
+✅ Atividades Fonéticas
+✅ Fichas Interativas
+✅ Montagem de Palavras
+✅ Material pronto para imprimir
+✅ Acesso digital
+✅ Bônus 1: Fichas Silábicas Extras
+✅ Bônus 2: Kit de Reforço da Alfabetização
+✅ Bônus 3: Atividades Lúdicas de Fixação
+
+Adicionar um selo no card:
+MAIS COMPLETO
+
+Ou:
+MELHOR ESCOLHA
+
+Botão:
+ADQUIRIR AGORA
+
+Visual:
+Este card deve ter mais destaque, com borda colorida, selo chamativo, sombra mais forte, fundo levemente destacado e uso de cores como azul vivo, amarelo e laranja.
+
+O objetivo é fazer a Oferta Premium parecer a escolha mais vantajosa, sem desvalorizar a Oferta Básica.
+
+6ª Seção: Exemplos do material que o cliente vai receber, carrossel com 5 fotos.
+
+Crie uma seção mostrando exemplos do material que o cliente vai receber.
+
+A seção deve ter um carrossel com 5 fotos ou mockups.
+
+Indique os espaços assim:
+
+- Imagem 1: Mockup da capa do Kit Grafismo Fonético
+- Imagem 2: Página de atividade de grafismo
+- Imagem 3: Atividade fonética com sons e sílabas
+- Imagem 4: Fichas interativas para alfabetização
+- Imagem 5: Exercício de montagem de palavras
+
+Crie também um campo visual para mockups futuros, com a seguinte indicação:
+
+[INSERIR MOCKUPS DO MATERIAL AQUI]
+
+Esses mockups devem mostrar o produto de forma bonita, profissional e alinhada com a identidade visual da marca Alfabetiza Kids.
+
+Sugestões de mockups:
+
+- Caderno aberto com atividades
+- Páginas impressas sobre uma mesa infantil
+- Tablet ou celular mostrando o PDF
+- Fichas coloridas espalhadas
+- Capa do produto com a logo Alfabetiza Kids
+- Criança ou adulto usando o material de forma educativa, sem exageros
+
+Crie também um pequeno texto explicando que o cliente poderá visualizar exemplos do material antes de comprar.
+
+7ª Seção: Depoimentos, faça 3 depoimentos de clientes que compraram o produto.
+
+Crie 3 depoimentos fictícios e realistas de clientes que compraram o produto.
+
+Os depoimentos devem parecer naturais e podem ser de:
+
+- Uma mãe
+- Uma professora
+- Uma psicopedagoga ou mediadora escolar
+
+Cada depoimento deve falar sobre como o material ajudou a criança a se interessar mais pelas atividades, praticar a leitura, melhorar o traçado ou avançar no processo de alfabetização.
+
+Os depoimentos devem ser apresentados em cards bonitos, com nome fictício, pequena identificação e estrelas de avaliação.
+
+Exemplo:
+
+★★★★★
+“Meu filho tinha muita dificuldade para se concentrar nas atividades, mas com o material ficou tudo mais visual e divertido. Ele começou a fazer os exercícios com mais interesse.”
+— Mariana S., mãe
+
+8ª Seção: Garantia incondicional de 7 dias.
+
+Crie uma seção de garantia com linguagem segura e confiável.
+
+Explique que o cliente tem 7 dias de garantia incondicional.
+
+Se não gostar do material ou achar que não é para ele, pode solicitar o reembolso dentro do prazo de garantia.
+
+Use um tom tranquilo, transmitindo confiança.
+
+Inclua um selo visual de garantia com:
+
+Garantia Incondicional de 7 Dias
+
+9ª Seção: Perguntas Frequentes, crie 5 perguntas com respostas.
+
+Crie 5 perguntas frequentes com respostas.
+
+As perguntas devem abordar:
+
+1. O material é físico ou digital?
+2. Como vou receber o produto?
+3. Preciso pagar frete?
+4. Posso imprimir mais de uma vez?
+5. Qual a diferença entre a Oferta Básica e a Oferta Premium?
+
+Responda de forma clara, simples e objetiva.
+
+10ª Seção: Rodapé simples © 2026 Alfabetiza Kids. Todos os direitos reservados.
+
+Crie um rodapé simples com a logo Alfabetiza Kids, links básicos e a frase:
+
+© 2026 Alfabetiza Kids. Todos os direitos reservados.
+
+A página deve ter tom educativo, familiar, acolhedor e profissional.
+Evite promessas exageradas.
+Use chamadas para ação ao longo da página.
+A copy deve ser persuasiva, mas simples, clara e confiável.
+O design deve parecer profissional, infantil, harmônico e focado em conversão.
