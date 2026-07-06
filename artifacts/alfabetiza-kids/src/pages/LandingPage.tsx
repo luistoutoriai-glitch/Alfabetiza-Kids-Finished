@@ -11,6 +11,7 @@ import fotoProfessora from '@assets/image_1783325582842.png';
 import fotoPsicopedagoga from '@assets/image_1783325684622.png';
 import fotoProfessoraHero from '@assets/image_1783326285174.png';
 import fotoMaeCrianca from '@assets/image_1783360676245.png';
+import fichasSilabicas from '@assets/image_1783361140901.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -314,17 +315,20 @@ export default function LandingPage() {
               {
                 num: "BÔNUS 1",
                 title: "Fichas Silábicas Extras",
-                desc: "Fichas prontas para trabalhar sílabas simples e ajudar a criança a formar palavrinhas com mais facilidade."
+                desc: "Fichas prontas para trabalhar sílabas simples e ajudar a criança a formar palavrinhas com mais facilidade.",
+                image: fichasSilabicas
               },
               {
                 num: "BÔNUS 2",
                 title: "Kit de Reforço da Alfabetização",
-                desc: "Atividades extras para reforçar leitura, escrita, sons, coordenação motora e reconhecimento de palavras."
+                desc: "Atividades extras para reforçar leitura, escrita, sons, coordenação motora e reconhecimento de palavras.",
+                image: null
               },
               {
                 num: "BÔNUS 3",
                 title: "Atividades Lúdicas de Fixação",
-                desc: "Exercícios divertidos para manter a criança interessada e reforçar o aprendizado de forma leve e prática."
+                desc: "Exercícios divertidos para manter a criança interessada e reforçar o aprendizado de forma leve e prática.",
+                image: null
               }
             ].map((bonus, i) => (
               <FadeIn key={i} delay={i * 0.1}>
@@ -332,9 +336,19 @@ export default function LandingPage() {
                   <div className="absolute -top-6 left-8 bg-[#FF7A00] text-white font-display font-bold px-4 py-2 rounded-xl shadow-lg rotate-[-3deg]">
                     {bonus.num}
                   </div>
-                  <div className="w-16 h-16 bg-[#FFF9EF] rounded-full flex items-center justify-center mb-6 mt-4">
-                    <Gift className="w-8 h-8 text-[#FF7A00]" />
-                  </div>
+                  {bonus.image ? (
+                    <div className="mb-6 mt-4 flex justify-center">
+                      <img
+                        src={bonus.image}
+                        alt={bonus.title}
+                        className="w-36 h-auto rounded-2xl shadow-md object-contain"
+                      />
+                    </div>
+                  ) : (
+                    <div className="w-16 h-16 bg-[#FFF9EF] rounded-full flex items-center justify-center mb-6 mt-4">
+                      <Gift className="w-8 h-8 text-[#FF7A00]" />
+                    </div>
+                  )}
                   <h3 className="text-2xl font-display font-bold mb-4">{bonus.title}</h3>
                   <p className="text-[#002B7F]/80 font-medium leading-relaxed">{bonus.desc}</p>
                 </div>
