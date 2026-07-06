@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
+import PurchaseNotification from '../components/PurchaseNotification';
 import productMockup from '@assets/image_1783323107462.png';
 import { motion } from 'framer-motion';
 import {
@@ -86,6 +87,7 @@ export default function LandingPage() {
 
   return (
     <div className="min-h-screen bg-[#FFF9EF] font-sans text-[#002B7F] overflow-x-hidden">
+      <PurchaseNotification />
       {/* Section 1 — Hero */}
       <section className="pt-8 pb-16 md:pt-16 md:pb-24 px-4 relative overflow-hidden">
         {/* Background blobs */}
