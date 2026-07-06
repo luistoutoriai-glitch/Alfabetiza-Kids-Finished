@@ -6,6 +6,7 @@ import kitGrafismo from '@assets/kit_grafismo_1783324355066.png';
 import montagemPalavras from '@assets/image_1783324566568.png';
 import atividadesFoneticas from '@assets/image_1783324764973.png';
 import seloGarantia from '@assets/image_1783325159032.png';
+import fotoMae from '@assets/image_1783325438688.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -521,7 +522,8 @@ export default function LandingPage() {
                 text: "Meu filho tinha muita dificuldade para se concentrar nas atividades, mas com o material ficou tudo mais visual e divertido. Ele começou a fazer os exercícios com muito mais interesse e já está reconhecendo as primeiras sílabas!",
                 name: "Mariana S.",
                 role: "Mãe",
-                color: "bg-[#FF7A00]"
+                color: "bg-[#FF7A00]",
+                photo: fotoMae
               },
               {
                 text: "Uso o material com meus alunos na sala de reforço e a diferença é enorme. As fichas são bem elaboradas e as crianças adoram as atividades de montagem de palavras. Super recomendo para outras professoras!",
@@ -545,9 +547,13 @@ export default function LandingPage() {
                     "{test.text}"
                   </p>
                   <div className="flex items-center gap-4 mt-auto">
-                    <div className={`w-12 h-12 rounded-full ${test.color} flex items-center justify-center text-white font-display font-bold text-xl`}>
-                      {test.name.charAt(0)}
-                    </div>
+                    {test.photo ? (
+                      <img src={test.photo} alt={test.name} className="w-12 h-12 rounded-full object-cover object-top shrink-0" />
+                    ) : (
+                      <div className={`w-12 h-12 rounded-full ${test.color} flex items-center justify-center text-white font-display font-bold text-xl shrink-0`}>
+                        {test.name.charAt(0)}
+                      </div>
+                    )}
                     <div>
                       <h4 className="font-bold text-[#002B7F]">{test.name}</h4>
                       <p className="text-sm text-[#002B7F]/60 font-medium">{test.role}</p>
