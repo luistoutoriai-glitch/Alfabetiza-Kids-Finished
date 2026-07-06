@@ -98,17 +98,6 @@ export default function LandingPage() {
         </div>
 
         <div className="max-w-5xl mx-auto text-center">
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            className="inline-flex items-center gap-3 bg-white px-6 py-3 rounded-full shadow-sm border border-[#00B8B0]/20 mb-8"
-          >
-            <BookOpen className="w-8 h-8 text-[#00B8B0]" />
-            <span className="font-display font-bold text-2xl tracking-tight text-[#002B7F]">
-              Alfabetiza Kids
-            </span>
-          </motion.div>
-
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}

@@ -1,0 +1,159 @@
+Faça as seguintes alterações na página de vendas do Alfabetiza Kids, mantendo a identidade visual atual, a paleta de cores da logo e o estilo infantil, educativo, profissional e harmônico.
+
+Não altere a estrutura principal da página, apenas melhore os pontos abaixo:
+
+1. MELHORAR A PRIMEIRA DOBRA DA PÁGINA
+
+A primeira seção precisa ficar mais direta, clara e forte para conversão.
+
+Altere o título principal para algo mais objetivo:
+
+Ajude seu filho a praticar letras, traçados e coordenação motora com atividades prontas para imprimir
+
+Altere o subtítulo para:
+
+Com o Alfabetiza Kids, a criança desenvolve grafismo, escrita, coordenação motora, sons e primeiras palavrinhas com um material educativo, visual e divertido para usar em casa ou na escola.
+
+Adicione logo abaixo do subtítulo uma linha curta com benefícios rápidos, em formato de selos ou pequenos badges:
+
+PDF pronto para imprimir • Receba na hora • Use em casa ou na escola
+
+Mantenha o botão principal com o texto:
+
+ADQUIRIR AGORA
+
+O botão deve continuar levando para a seção dos kits/preços.
+
+Mantenha o mockup do livro na primeira seção, mas deixe ele mais valorizado, com sombra suave, bordas arredondadas e boa proporção no mobile.
+
+2. MELHORAR A SEÇÃO “O QUE VOCÊ VAI RECEBER”
+
+A seção “O que você vai receber” precisa ficar mais visual, clara e com maior valor percebido.
+
+Adicionar um mockup menor da capa do livro/caderno ao lado dos cards no desktop.
+
+No mobile, o mockup deve aparecer primeiro e os cards logo abaixo.
+
+Adicionar uma frase introdutória antes dos cards:
+
+Você recebe um material digital completo, com capa profissional, páginas organizadas e atividades prontas para imprimir e aplicar com a criança.
+
+Melhorar os cards dessa seção para ficarem mais chamativos e fáceis de ler.
+
+Cada card deve ter:
+- Ícone infantil/educativo
+- Título em destaque
+- Texto curto e claro
+- Fundo claro/creme
+- Bordas arredondadas
+- Sombra suave
+- Cores da identidade visual Alfabetiza Kids
+
+Organizar os itens assim:
+
+📘 Caderno de Grafismo com Capa Profissional
+Material em PDF com capa personalizada, páginas organizadas e atividades prontas para imprimir.
+
+✏️ Atividades de Grafismo
+Exercícios para trabalhar traçado, coordenação motora fina e controle da escrita.
+
+🔤 Atividades Fonéticas
+Atividades para ajudar a criança a reconhecer sons, sílabas e primeiras palavrinhas.
+
+🧩 Fichas Interativas
+Recursos visuais e lúdicos para deixar o aprendizado mais leve e divertido.
+
+📝 Montagem de Palavras
+Exercícios práticos para formar palavras e reforçar o processo de alfabetização.
+
+Garantir que os textos fiquem bem legíveis no celular, com fonte maior, bom espaçamento e contraste adequado.
+
+3. DESTACAR MAIS O KIT COMPLETO
+
+Na seção de preços/kits, deixar o Kit Completo ainda mais atrativo e evidente como a melhor escolha.
+
+Adicionar uma frase comparativa entre os dois kits ou dentro do card do Kit Completo:
+
+Por apenas R$13 a mais, você leva o material completo + todos os bônus especiais.
+
+Essa frase deve ficar bem visível, com destaque em amarelo, laranja ou verde, sem poluir o layout.
+
+No card do Kit Completo, manter ou reforçar o selo:
+
+MELHOR ESCOLHA
+
+Também pode adicionar uma pequena tag:
+
+Mais vantajoso para alfabetização completa
+
+O card do Kit Completo deve ter:
+- Borda mais forte
+- Sombra mais destacada
+- Fundo levemente diferente
+- Selo chamativo
+- Botão mais evidente
+- Preço promocional em verde
+
+O objetivo é fazer o cliente perceber que o Kit Completo entrega muito mais valor por pouca diferença de preço.
+
+Manter os nomes:
+
+KIT ESSENCIAL
+KIT COMPLETO
+
+Manter os valores:
+
+Kit Essencial:
+De R$29,90
+Por R$14,90
+
+Kit Completo:
+De R$57,90
+Por R$27,90
+
+Todos os botões devem continuar com o texto:
+
+ADQUIRIR AGORA
+
+4. ADICIONAR BOTÃO FIXO NO RODAPÉ NO MOBILE
+
+Adicionar um botão fixo no rodapé da tela apenas na versão mobile.
+
+Esse botão deve acompanhar a rolagem da página e levar o usuário diretamente para a seção dos kits/preços.
+
+Texto do botão:
+
+ADQUIRIR AGORA
+
+O botão fixo deve ser chamativo, mas sem atrapalhar a leitura da página.
+
+Estilo recomendado:
+- Fundo azul vivo ou laranja
+- Texto branco
+- Bordas arredondadas
+- Sombra suave
+- Altura confortável para clique no celular
+- Pequeno espaçamento das bordas da tela
+- Deve ficar fixo na parte inferior da tela
+
+O botão deve desaparecer ou não ser necessário no desktop.
+
+5. AJUSTES GERAIS
+
+Melhorar a legibilidade geral no mobile:
+- Aumentar um pouco o tamanho dos textos pequenos
+- Melhorar espaçamento entre blocos
+- Evitar textos muito comprimidos
+- Garantir bom contraste entre texto e fundo
+- Manter a página leve, limpa e profissional
+
+Manter a identidade visual do Alfabetiza Kids, usando:
+- Azul escuro
+- Azul vivo
+- Verde água/turquesa
+- Amarelo
+- Laranja
+- Branco
+- Creme claro
+
+A página deve continuar com aparência infantil, educativa, confiável e focada em conversão.
