@@ -8,6 +8,7 @@ import atividadesFoneticas from '@assets/image_1783324764973.png';
 import seloGarantia from '@assets/garantia-removebg-preview_1783325555598.png';
 import fotoMae from '@assets/image_1783325438688.png';
 import fotoProfessora from '@assets/image_1783325582842.png';
+import fotoPsicopedagoga from '@assets/image_1783325684622.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -537,7 +538,8 @@ export default function LandingPage() {
                 text: "Trabalho como psicopedagoga e indico esse kit para as famílias dos meus pacientes. O material é lúdico, progressivo e ajuda muito no processo de alfabetização. Excelente custo-benefício.",
                 name: "Dra. Fernanda L.",
                 role: "Psicopedagoga",
-                color: "bg-[#00B8B0]"
+                color: "bg-[#00B8B0]",
+                photo: fotoPsicopedagoga
               }
             ].map((test, i) => (
               <FadeIn key={i} delay={i * 0.1}>
