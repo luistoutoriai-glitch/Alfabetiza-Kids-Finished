@@ -442,7 +442,7 @@ export default function LandingPage() {
                     ))}
                   </div>
                 </ul>
-                <CtaButton className="w-full text-xl py-5 shadow-[0_6px_0_#005bb5]" />
+                <CtaButton className="w-full text-xl py-5 !bg-[#00A651] !shadow-[0_6px_0_#007a3d] hover:!shadow-[0_4px_0_#007a3d]" />
               </div>
             </FadeIn>
           </div>
