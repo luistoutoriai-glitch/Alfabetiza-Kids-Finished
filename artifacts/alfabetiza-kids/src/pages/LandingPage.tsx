@@ -379,7 +379,7 @@ export default function LandingPage() {
                   <h3 className="text-lg font-display font-bold mb-2">{bonus.title}</h3>
                   <p className="text-[#002B7F]/75 text-sm leading-relaxed flex-1">{bonus.desc}</p>
                   <div className="mt-4 pt-3 border-t border-gray-100">
-                    <p className="text-gray-400 text-xs line-through">Valor de referência: {bonus.value}</p>
+                    <p className="text-gray-400 text-xs line-through">Valor: {bonus.value}</p>
                     <p className="text-[#00A651] font-display font-bold text-sm mt-0.5">✅ GRÁTIS no Kit Completo</p>
                   </div>
                 </div>
@@ -403,7 +403,7 @@ export default function LandingPage() {
                       <h3 className="text-xl font-display font-bold mb-3">{bonus.title}</h3>
                       <p className="text-[#002B7F]/80 font-medium leading-relaxed text-sm">{bonus.desc}</p>
                       <div className="mt-5 pt-4 border-t border-gray-100">
-                        <p className="text-gray-400 text-xs line-through">Valor de referência: {bonus.value}</p>
+                        <p className="text-gray-400 text-xs line-through">Valor: {bonus.value}</p>
                         <p className="text-[#00A651] font-display font-bold text-sm mt-1">✅ GRÁTIS no Kit Completo</p>
                       </div>
                     </div>
