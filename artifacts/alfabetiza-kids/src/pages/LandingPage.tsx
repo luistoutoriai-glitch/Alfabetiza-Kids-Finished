@@ -5,7 +5,7 @@ import fichasInterativas from '@assets/fichas_interativas_1783324224158.png';
 import kitGrafismo from '@assets/kit_grafismo_1783324355066.png';
 import montagemPalavras from '@assets/image_1783324566568.png';
 import atividadesFoneticas from '@assets/image_1783324764973.png';
-import seloGarantia from '@assets/image_1783325449611.png';
+import seloGarantia from '@assets/garantia-removebg-preview_1783325555598.png';
 import fotoMae from '@assets/image_1783325438688.png';
 import { motion } from 'framer-motion';
 import {
