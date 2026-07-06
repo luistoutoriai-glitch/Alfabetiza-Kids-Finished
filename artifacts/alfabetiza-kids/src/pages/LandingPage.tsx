@@ -5,6 +5,7 @@ import fichasInterativas from '@assets/fichas_interativas_1783324224158.png';
 import kitGrafismo from '@assets/kit_grafismo_1783324355066.png';
 import montagemPalavras from '@assets/image_1783324566568.png';
 import atividadesFoneticas from '@assets/image_1783324764973.png';
+import seloGarantia from '@assets/image_1783325159032.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -568,13 +569,8 @@ export default function LandingPage() {
         <div className="max-w-4xl mx-auto">
           <FadeIn>
             <div className="bg-[#00B8B0]/5 border-2 border-[#00B8B0]/20 rounded-[3rem] p-8 md:p-16 flex flex-col md:flex-row items-center gap-12">
-              <div className="flex-shrink-0 relative">
-                <div className="absolute inset-0 bg-[#00B8B0] rounded-full blur-xl opacity-20"></div>
-                <div className="w-48 h-48 bg-gradient-to-br from-[#002B7F] to-[#0077E6] rounded-full flex flex-col items-center justify-center text-white shadow-2xl relative border-8 border-white">
-                  <ShieldCheck className="w-16 h-16 text-[#FFC400] mb-2" />
-                  <span className="font-display font-black text-4xl">7 DIAS</span>
-                  <span className="text-xs font-bold tracking-widest uppercase">Garantia</span>
-                </div>
+              <div className="flex-shrink-0">
+                <img src={seloGarantia} alt="Garantia 7 dias incondicional" className="w-52 h-52 object-contain drop-shadow-xl" />
               </div>
               
               <div className="text-center md:text-left">
