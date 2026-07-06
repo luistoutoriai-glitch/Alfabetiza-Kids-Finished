@@ -10,6 +10,7 @@ import fotoMae from '@assets/image_1783325438688.png';
 import fotoProfessora from '@assets/image_1783325582842.png';
 import fotoPsicopedagoga from '@assets/image_1783325684622.png';
 import fotoProfessoraHero from '@assets/image_1783326285174.png';
+import fotoMaeCrianca from '@assets/image_1783360676245.png';
 import { motion } from 'framer-motion';
 import {
   Star,
@@ -249,6 +250,13 @@ export default function LandingPage() {
         <div className="max-w-5xl mx-auto">
           <FadeIn>
             <div className="text-center mb-12">
+              <div className="flex justify-center mb-8">
+                <img
+                  src={fotoMaeCrianca}
+                  alt="Mãe e criança estudando juntos com o material Alfabetiza Kids"
+                  className="w-full max-w-sm md:max-w-md h-auto rounded-3xl shadow-xl border border-white/60 object-cover"
+                />
+              </div>
               <h2 className="text-3xl md:text-5xl font-display font-bold mb-4">
                 Por que escolher nosso material?
               </h2>
