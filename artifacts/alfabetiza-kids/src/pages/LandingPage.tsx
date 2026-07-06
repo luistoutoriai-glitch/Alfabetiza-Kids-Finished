@@ -464,7 +464,6 @@ export default function LandingPage() {
               <div className="flex gap-6 py-8">
                 {[
                   { title: "Kit Grafismo Fonético", color: "bg-[#002B7F]", icon: BookOpen, image: kitGrafismo },
-                  { title: "Página de atividade de grafismo", color: "bg-[#FF7A00]", icon: Pencil },
                   { title: "Atividade fonética com sons e sílabas", color: "bg-[#0077E6]", icon: Type, image: atividadesFoneticas },
                   { title: "Fichas interativas para alfabetização", color: "bg-[#FFC400]", icon: Star, image: fichasInterativas },
                   { title: "Exercício de montagem de palavras", color: "bg-[#00B8B0]", icon: Puzzle, image: montagemPalavras }
